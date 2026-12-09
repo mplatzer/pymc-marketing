@@ -103,7 +103,7 @@ test = [
     "ipykernel",
     "jax",
     "graphviz>=0.20.1",
-    "papermill",
+    "nbclient>=0.10.4",
     "polars>=1.0.0",
     "pyprojroot",
     "pytest-cov>=3.0.0",
